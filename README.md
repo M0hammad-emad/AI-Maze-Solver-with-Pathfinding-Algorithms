@@ -257,21 +257,6 @@ The algorithms demonstrated in this project are widely used in:
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots or GIFs here to demonstrate the visualization.
-
-Example:
-
-```
-images/
-    maze.png
-    bfs.gif
-    astar.gif
-```
-
----
-
 # 🔮 Future Improvements
 
 - Diagonal movement
